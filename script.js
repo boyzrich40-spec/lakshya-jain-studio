@@ -71,7 +71,7 @@ function render(filter = 'all') {
         <img
           loading="lazy"
           src="${imagePath(p[3])}"
-          alt="${p[0]}"
+         alt="${p[0]} — ${p[1]} graphic design portfolio by Lakshya Jain"
         />
       </div>
       <div class="work-info">
@@ -119,7 +119,7 @@ function openLightbox(i) {
   const p = shown[current];
 
   img.src = imagePath(p[3]);
-  img.alt = p[0];
+img.alt = `${p[0]} — ${p[1]} graphic design portfolio by Lakshya Jain`;
 
   caption.textContent =
     `${p[0]} · ${p[1]} · Portfolio page ${p[3]}`;
