@@ -1708,3 +1708,162 @@ a, button { -webkit-tap-highlight-color: transparent; }
 @media (prefers-reduced-motion: reduce) {
   .art-orbit, .art-stamp, .floating-note { animation: none !important; }
 }
+
+
+/* =========================================================
+   SIGNATURE PORTFOLIO UPGRADE · LUXURY CREATIVE DIRECTION
+========================================================= */
+
+.studio-marquee {
+  overflow: hidden;
+  border-top: 1px solid rgba(217,182,108,.2);
+  border-bottom: 1px solid rgba(217,182,108,.2);
+  background: #0e0d0a;
+  padding: 17px 0;
+}
+.marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 34px;
+  width: max-content;
+  animation: studioMarquee 34s linear infinite;
+}
+.marquee-track span {
+  color: #d7d0c0;
+  font: 700 10px 'Manrope', sans-serif;
+  letter-spacing: .24em;
+  white-space: nowrap;
+}
+.marquee-track i { color: var(--gold); font-style: normal; font-size: 15px; }
+@keyframes studioMarquee { to { transform: translateX(-50%); } }
+
+.featured-work {
+  background: radial-gradient(ellipse at 80% 10%, rgba(217,182,108,.075), transparent 38%), #0d0d0b;
+  border-top: 1px solid var(--line);
+}
+.featured-grid {
+  display: grid;
+  grid-template-columns: 1.18fr 1fr 1fr;
+  gap: 18px;
+  margin-top: 48px;
+  align-items: start;
+}
+.featured-card {
+  min-width: 0;
+  color: var(--text);
+  text-decoration: none;
+  display: block;
+}
+.featured-card:nth-child(2) { margin-top: 42px; }
+.featured-card:nth-child(3) { margin-top: 84px; }
+.featured-image {
+  height: 310px;
+  position: relative;
+  overflow: hidden;
+  background: #17150f;
+  border: 1px solid rgba(217,182,108,.22);
+}
+.featured-tall .featured-image { height: 390px; }
+.featured-image::after {
+  content: ''; position: absolute; inset: 0;
+  background: linear-gradient(180deg, transparent 58%, rgba(0,0,0,.38));
+  pointer-events: none;
+}
+.featured-image img {
+  width: 100%; height: 100%; object-fit: contain; object-position: center; display: block;
+  transition: transform .7s cubic-bezier(.2,.7,.2,1), filter .5s ease;
+}
+.featured-card:hover .featured-image img { transform: scale(1.055); filter: saturate(1.08); }
+.featured-image > span {
+  position: absolute; z-index: 1; top: 14px; left: 14px;
+  padding: 8px 10px; background: rgba(9,9,9,.78);
+  color: var(--gold); font-size: 8px; font-weight: 700; letter-spacing: .17em;
+  border: 1px solid rgba(217,182,108,.28);
+}
+.featured-caption {
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 17px 2px 0; border-top: 1px solid rgba(217,182,108,.18);
+}
+.featured-caption h3 { margin: 0 0 6px; font: 600 16px 'Manrope', sans-serif; }
+.featured-caption p { margin: 0; color: #918b80; font-size: 11px; }
+.featured-caption b { color: var(--gold); font-size: 20px; font-weight: 400; transition: transform .25s ease; }
+.featured-card:hover .featured-caption b { transform: translate(4px,-4px); }
+.featured-more { display: inline-block; margin-top: 42px; }
+
+.toolkit {
+  display: grid; grid-template-columns: 1.05fr .95fr; gap: 8vw; align-items: center;
+  background: #090909; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
+}
+.toolkit h2, .client-experience h2 {
+  margin: 22px 0 18px; font: 500 clamp(38px, 4.8vw, 62px)/1.04 'Manrope', sans-serif;
+  letter-spacing: -.065em;
+}
+.toolkit h2 em, .client-experience h2 em { color: var(--gold); font-family: var(--serif); font-weight: 400; }
+.toolkit-copy > p, .experience-grid > div:first-child > p {
+  max-width: 470px; color: #aaa397; font-size: 14px; line-height: 1.85;
+}
+.toolkit-list { display: grid; gap: 12px; }
+.toolkit-list span {
+  display: flex; align-items: center; gap: 18px; padding: 17px 19px;
+  background: linear-gradient(110deg, #17150f, #10100e);
+  border: 1px solid rgba(217,182,108,.19); color: #d9d3c7;
+  font: 500 13px 'Manrope', sans-serif; transition: transform .25s ease, border-color .25s ease;
+}
+.toolkit-list span:hover { transform: translateX(6px); border-color: rgba(217,182,108,.65); }
+.toolkit-list b {
+  width: 35px; height: 35px; display: grid; place-items: center;
+  border: 1px solid rgba(217,182,108,.5); color: var(--gold);
+  font: 700 12px 'Manrope', sans-serif;
+}
+
+.client-experience {
+  background: #10100e; border-top: 1px solid var(--line);
+}
+.experience-grid {
+  display: grid; grid-template-columns: .9fr 1.1fr; gap: 9vw; margin-top: 32px;
+}
+.experience-grid > div:first-child > p { max-width: 420px; }
+.experience-points { border-top: 1px solid rgba(217,182,108,.25); }
+.experience-point {
+  display: grid; grid-template-columns: 48px 1fr; gap: 15px;
+  padding: 21px 0; border-bottom: 1px solid rgba(217,182,108,.18);
+  transition: padding .25s ease;
+}
+.experience-point:hover { padding-left: 8px; }
+.experience-point > span { color: var(--gold); font-size: 10px; letter-spacing: .1em; padding-top: 3px; }
+.experience-point h3 { margin: 0 0 7px; font: 600 16px 'Manrope', sans-serif; }
+.experience-point p { margin: 0; color: #969084; font-size: 12px; line-height: 1.7; }
+
+/* Give the page a little more depth without distracting from the work. */
+.hero { isolation: isolate; }
+.hero::after {
+  content: 'LJ'; position: absolute; z-index: -1; right: 2vw; bottom: -95px;
+  color: rgba(217,182,108,.025); font: italic 400 clamp(180px, 30vw, 430px)/1 Georgia, serif;
+  letter-spacing: -.13em; pointer-events: none;
+}
+.section-kicker { text-transform: uppercase; }
+.service, .price-card, .process-step, .work-card { will-change: transform; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
+
+@media (max-width: 900px) {
+  .featured-grid { grid-template-columns: repeat(2, minmax(0,1fr)); }
+  .featured-card:nth-child(2), .featured-card:nth-child(3) { margin-top: 0; }
+  .featured-card:nth-child(3) { grid-column: 1 / -1; max-width: calc(50% - 9px); }
+  .toolkit, .experience-grid { grid-template-columns: 1fr; gap: 38px; }
+}
+@media (max-width: 600px) {
+  .studio-marquee { padding: 14px 0; }
+  .marquee-track { gap: 22px; }
+  .marquee-track span { font-size: 9px; }
+  .featured-grid { grid-template-columns: 1fr; gap: 28px; margin-top: 32px; }
+  .featured-card:nth-child(3) { grid-column: auto; max-width: none; }
+  .featured-image, .featured-tall .featured-image { height: 340px; }
+  .featured-more { margin-top: 30px; }
+  .toolkit-list span { padding: 14px; }
+  .experience-point { grid-template-columns: 34px 1fr; }
+  .hero::after { right: -30px; bottom: -30px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; }
+  .featured-image img { transition: none; }
+}
