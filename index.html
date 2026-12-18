@@ -15,6 +15,25 @@
   <meta name="robots" content="index,follow">
   <meta name="google-site-verification" content="39qbj3FPl35F3P7SAUz3JIIpOVn9xw82pyKbK3XzlmQ">
   <meta name="color-scheme" content="dark">
+  <meta name="author" content="Lakshya Jain">
+  <meta property="og:locale" content="en_IN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Lakshya Jain Studio | Graphic Design & Branding">
+  <meta name="twitter:description" content="Design that makes brands stand out. Explore branding, packaging, social media and print design.">
+  <link rel="canonical" href="https://boyzrich40-spec.github.io/lakshya-jain-studio/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Lakshya Jain Studio",
+    "url": "https://boyzrich40-spec.github.io/lakshya-jain-studio/",
+    "email": "lakshyajain.design@gmail.com",
+    "telephone": "+91-8178468006",
+    "founder": { "@type": "Person", "name": "Lakshya Jain" },
+    "areaServed": "India",
+    "description": "Freelance graphic design services including logo design, brand identity, social media design, packaging, posters and print design."
+  }
+  </script>
 
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
 
@@ -25,11 +44,12 @@
 
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 
 <body>
 
+  <a class="skip-link" href="#main-content">Skip to content</a>
   <div class="grain"></div>
 
   <!-- HEADER -->
@@ -41,6 +61,7 @@
     </a>
 
     <button class="menu-toggle"
+      type="button"
       aria-label="Open navigation"
       aria-expanded="false"
       aria-controls="mainNav">☰</button>
@@ -56,7 +77,7 @@
 
   </header>
 
-  <main>
+  <main id="main-content">
 
     <!-- HERO SECTION -->
     <section class="hero" id="home">
@@ -67,11 +88,11 @@
           <span></span> INDEPENDENT GRAPHIC DESIGNER · INDIA
         </p>
 
-        <h1>Creative Graphic Design for Businesses That Want to Grow.</h1>
+        <h1>Design that makes<br><em>brands stand out.</em></h1>
 
         <p class="hero-desc">
-          I’m Lakshya Jain — I help businesses turn ideas into clear,
-          memorable visuals through thoughtful graphic design.
+          I’m Lakshya Jain, a freelance graphic designer helping businesses
+          turn ideas into clear, memorable visuals through thoughtful design.
         </p>
 
         <div class="hero-actions">
@@ -94,7 +115,7 @@
 
       </div>
 
-      <div class="hero-art reveal">
+      <div class="hero-art reveal" aria-label="Graphic design studio visual artwork">
 
         <div class="art-frame">
 
@@ -564,17 +585,17 @@
 
 
   <!-- PORTFOLIO LIGHTBOX -->
-  <div class="lightbox" id="lightbox" aria-hidden="true">
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Portfolio project preview">
 
-    <button class="lightbox-close" aria-label="Close preview">×</button>
-    <button class="lightbox-prev" aria-label="Previous project">←</button>
+    <button class="lightbox-close" type="button" aria-label="Close preview">×</button>
+    <button class="lightbox-prev" type="button" aria-label="Previous project">←</button>
 
     <figure>
       <img src="" alt="">
       <figcaption></figcaption>
     </figure>
 
-    <button class="lightbox-next" aria-label="Next project">→</button>
+    <button class="lightbox-next" type="button" aria-label="Next project">→</button>
 
   </div>
 
@@ -592,7 +613,7 @@
 
 
   <!-- JAVASCRIPT -->
-  <script src="script.js?v=2"></script>
+  <script src="script.js?v=3"></script>
 
 </body>
 </html>

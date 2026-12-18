@@ -453,3 +453,41 @@ I visited your website and would like to discuss my project.`;
 /* ==========================================
    END OF LAKSHYA JAIN STUDIO JAVASCRIPT
 ========================================== */
+
+
+/* ==========================================
+   15. PREMIUM HEADER + ACCESSIBILITY DETAILS
+========================================== */
+
+const studioHeader = document.querySelector('.topbar');
+
+function updateHeaderState() {
+  if (!studioHeader) return;
+  studioHeader.classList.toggle('scrolled', window.scrollY > 24);
+}
+
+updateHeaderState();
+window.addEventListener('scroll', updateHeaderState, { passive: true });
+
+// Expose selected portfolio filter state to assistive technology.
+document.querySelectorAll('.filter').forEach(button => {
+  button.setAttribute('aria-pressed', button.classList.contains('active') ? 'true' : 'false');
+  button.addEventListener('click', () => {
+    document.querySelectorAll('.filter').forEach(filterButton => {
+      filterButton.setAttribute('aria-pressed', filterButton === button ? 'true' : 'false');
+    });
+  });
+});
+
+// Escape closes the mobile navigation when it is open.
+document.addEventListener('keydown', event => {
+  if (event.key !== 'Escape') return;
+  const mobileNav = document.querySelector('.topbar nav');
+  const menuButton = document.querySelector('.menu-toggle');
+  if (mobileNav?.classList.contains('open')) {
+    mobileNav.classList.remove('open');
+    menuButton?.setAttribute('aria-expanded', 'false');
+    menuButton?.setAttribute('aria-label', 'Open navigation');
+    menuButton?.focus();
+  }
+});
